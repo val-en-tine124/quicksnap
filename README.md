@@ -1,6 +1,6 @@
 # QuickSnap
 
-A simple but comprehensive cross-platform text and image vault for Android. QuickSnap lets you capture notes, organize them in one place, and access them offline — all secured with local encrypted storage.
+A simple but comprehensive cross-platform note taking app for Android. QuickSnap lets you capture notes, organize them in one place, and access them offline — all secured with local encrypted storage.
 
 ![QuickSnap Image](quicksnap_banner.jpg)
 
